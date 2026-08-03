@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.hero{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('amazon_hero.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 100px 40px;
+}
+.herocontent{
+    color: #fff;
+    max-width: 600px;
+    text-align: center;
+}
+.herocontent h1{
+    font-size: 50px;
+    color: #eeeaea;
+    margin-bottom: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+}
+.herocontent H2, .herocontent H3{
+    font-size: 18px;
+    color: #fffbfb;
+    margin-bottom: 30px;
+    font-family: 'Poppins', sans-serif;
+}
+.but1{
+    background-color: #ff4b2b;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+.but1:hover{
+    background-color: #ff3a1a;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+.but2{
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.but2:hover{
+    background-color: #45a049;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+.heroimage{
+    flex: 1;
+}
+.heroimage img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
